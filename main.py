@@ -18,6 +18,10 @@ ENTRY = (
 )
 
 
+ENTRY_WORDS = len(ENTRY.split())
+assert ENTRY_WORDS < 100, ENTRY_WORDS
+
+
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
@@ -26,3 +30,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Cold-brew recipe kept under one hundred words.
+# Ratio, steep, strain, and dilution all stated.
